@@ -87,7 +87,7 @@ These are real jobs Substack users asked about. Cotlet lets ChatGPT, Claude or a
 
 #### How do I automatically sync my Substack subscribers to MailerLite, Kit or beehiiv without exporting a CSV every time?
 
-Partly. Substack has no native sync to other tools, only a CSV export on the Subscribers page and an embeddable signup form. With Cotlet, your agent reads new subscribers in your signed-in Substack and adds them to MailerLite, Kit, beehiiv or your CRM, signed in in the same Cloud Browser. Nothing is added until you say yes.
+Yes. Substack has no native sync, only a CSV export. With Cotlet, an automation checks your signed-in Substack every hour in the cloud and adds new subscribers to MailerLite, Kit, beehiiv or your CRM. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read the Substack subscribers added this week and add each one to my MailerLite list with email and signup date. Show me the list first."
 
@@ -95,7 +95,7 @@ As an API endpoint: Yes. Save the new-subscriber read as an endpoint in Cotlet a
 
 #### How do I connect Substack to Zapier or Make so a new subscriber from my website form is added to my Substack list?
 
-Partly. Substack has no Zapier or Make app and no public API for adding subscribers; you add them by hand or upload a CSV on the Subscribers page. With Cotlet, your agent takes each new form signup and adds it there. Nothing is added until you say yes.
+Yes. Substack has no Zapier or Make app and no API for adding subscribers. With Cotlet, an automation checks your form signups every 15 minutes in the cloud and adds each new one on the Subscribers page. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take today's new signups from my website form sheet and add each email as a Substack subscriber. Show me the emails before you add them."
 
@@ -103,7 +103,7 @@ As an API endpoint: Yes. Save the add-subscriber step as an endpoint in Cotlet a
 
 #### Can AI clean my Substack subscriber list and remove inactive free subscribers in bulk?
 
-Partly. Substack's Subscribers page can already prune inactive or undeliverable readers with its own filters. With Cotlet, your agent applies those filters, lists the free subscribers it would remove and removes them one by one. Nothing is removed until you say yes.
+Yes. Substack's Subscribers page can already prune inactive or undeliverable readers with its own filters. With Cotlet, an automation applies those filters every month in the cloud and removes the free subscribers they match, one by one. Nothing is removed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List free Substack subscribers who have not opened an email in 6 months and show me the count and names. Remove nobody yet."
 
@@ -111,13 +111,13 @@ As an API endpoint: Yes. Save the inactive-subscriber list as an endpoint in Cot
 
 #### How do I import 2,000+ subscribers from Mailchimp or Sendy into Substack when the upload keeps being rejected?
 
-Partly. Substack imports lists by upload on the Subscribers page, and publishers report large Mailchimp files being rejected. With Cotlet, your agent reads your export, trims it to the email column and uploads it in Substack, then reports what was accepted. Nothing is imported until you say yes.
+Yes. Substack imports lists by upload on the Subscribers page, and publishers report large Mailchimp files being rejected. With Cotlet, your agent reads your export, trims it to the email column, uploads it in Substack in parts and reports what was accepted. Nothing is imported until you say yes. After that it does it all.
 
 Ask your agent: "Read this Mailchimp export, keep only the email column and upload it to Substack as new subscribers. Tell me how many were accepted."
 
 #### Can an AI agent set up a welcome email series for new Substack subscribers?
 
-Partly. Substack lets you set one welcome email for free subscribers and one for paid, in Settings under Emails, not a series. With Cotlet, your agent writes and fills in those two emails and drafts the follow-up emails you can schedule as posts. Nothing changes until you say yes.
+Partly. Substack allows one welcome email for free and one for paid subscribers, not a series. With Cotlet, your agent writes and sets those two emails. Substack cannot send a timed series to each new subscriber, so Cotlet cannot either. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Write a welcome email for free subscribers and one for paid subscribers and put them into my Substack welcome email settings. Show me the text first."
 
@@ -133,13 +133,13 @@ As an API endpoint: Yes. Save the draft step as an endpoint in Cotlet and call i
 
 #### How do I bulk import my old blog posts (WordPress, Notion, TinyLetter Google Docs) into Substack with images?
 
-Partly. Substack imports posts from some platforms on its own, in Settings under Import. For the rest, your agent with Cotlet opens each old post and rebuilds it as a Substack draft with its images, one at a time. Nothing is created until you say yes to the first batch.
+Yes. Substack imports posts from some platforms on its own, in Settings under Import. For the rest, your agent with Cotlet opens each old post and rebuilds it as a Substack draft with its images, one at a time. Nothing is created until you say yes. After that it does it all.
 
 Ask your agent: "Take my last 10 WordPress posts and create a Substack draft for each, with the images. Show me the first one before you do the rest."
 
 #### How do I connect WordPress to Substack so a new blog post is also published or emailed on Substack?
 
-Partly. Substack has no public API for posts, so a new WordPress post cannot arrive on its own. With Cotlet, your agent reads the new post in WordPress and creates the Substack draft, both signed in in your Cloud Browser. Nothing is published or emailed until you say yes.
+Yes. Substack has no public API for posts. With Cotlet, an automation checks WordPress every hour in the cloud and creates the Substack post, both signed in in your Cloud Browser. Nothing is published or emailed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take my newest WordPress post and create a Substack draft with the same title, text and images. Do not send it."
 
@@ -165,7 +165,7 @@ As an API endpoint: Yes. Save the Notes scheduling as an endpoint in Cotlet and 
 
 #### How do I connect Substack to LinkedIn, X and Facebook so every new post is shared without my doing it by hand?
 
-Partly. Substack lets you edit the social preview of a post and connects YouTube for auto-upload, but it has no native auto-share to LinkedIn, X or Facebook. With Cotlet, your agent reads the new post and drafts the post for each network. Nothing is published until you say yes.
+Yes. Substack has no native auto-share to LinkedIn, X or Facebook. With Cotlet, an automation checks for new posts every hour in the cloud and publishes a post on each network you are signed in to. Nothing is published until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read my newest Substack post and write a LinkedIn post, an X post and a Facebook post that link to it. Do not publish them."
 
@@ -221,7 +221,7 @@ Ask your agent: "Export my Substack subscribers and posts, then check the Ghost 
 
 #### How do I move my podcast between Substack and another host and keep my RSS feed and episodes?
 
-Partly. Substack imports an existing podcast from its RSS URL, in the Podcast section of the dashboard. With Cotlet, your agent starts that import in your signed-in Substack and checks that the episodes came across. Nothing is imported until you say yes.
+Yes. Substack imports an existing podcast from its RSS URL, in the Podcast section of the dashboard. With Cotlet, your agent starts that import in your signed-in Substack, checks that the episodes came across and sets the redirect in your old host. Nothing is imported until you say yes. After that it does it all.
 
 Ask your agent: "Import my podcast into Substack from this RSS URL and list the episodes that came across."
 
